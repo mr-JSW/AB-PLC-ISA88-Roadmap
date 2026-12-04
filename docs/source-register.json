@@ -1,0 +1,57 @@
+{
+  "reviewed_at": "2026-12-04",
+  "scope": "Official source checks for the original Korean AB PLC learning roadmap; not a standards conformity assessment or native IDE validation.",
+  "sources": [
+    {
+      "id": "S88-01",
+      "publisher": "International Society of Automation",
+      "title": "ISA-88 Series of Standards",
+      "url": "https://www.isa.org/standards-and-publications/isa-standards/isa-88-standards",
+      "verified_claims": ["ISA-88 concerns batch process control.", "Part 1 concerns models and terminology.", "Public overview is not the complete licensed standard."],
+      "limitations": "No licensed normative text or clause-by-clause conformity evaluation was used."
+    },
+    {
+      "id": "AB-01",
+      "publisher": "Rockwell Automation",
+      "title": "Logix 5000 Controllers Tasks, Programs, and Routines",
+      "publication": "1756-PM005N-EN-P",
+      "publication_date": "November 2026",
+      "url": "https://literature.rockwellautomation.com/idc/groups/literature/documents/pm/1756-pm005_-en-p.pdf",
+      "verified_claims": ["Task, program, and routine execution is a controller programming concern separate from a functional hierarchy diagram.", "Periodic task selection and execution priority require deliberate design."],
+      "limitations": "Latest revision may document capabilities not available in an existing v36 project."
+    },
+    {
+      "id": "AB-02",
+      "publisher": "Rockwell Automation",
+      "title": "Logix 5000 Controllers I/O and Tag Data",
+      "publication": "1756-PM004M-EN-P",
+      "publication_date": "November 2026",
+      "url": "https://literature.rockwellautomation.com/idc/groups/literature/documents/pm/1756-pm004_-en-p.pdf",
+      "locators": ["Organize tags", "User-defined data types, printed pp.37–39", "Data access control"],
+      "verified_claims": ["User-defined data types group related machine or process data.", "I/O data mapping and external access are explicit design concerns."],
+      "limitations": "Roadmap UDT fields and request protocol are original design proposals, not prescribed fields from this manual."
+    },
+    {
+      "id": "AB-03",
+      "publisher": "Rockwell Automation",
+      "title": "PhaseManager Software User Manual",
+      "publication": "LOGIX-UM001C-EN-P",
+      "publication_date": "June 2016",
+      "url": "https://literature.rockwellautomation.com/idc/groups/literature/documents/um/logix-um001_-en-p.pdf",
+      "locators": ["Chapter 1: PhaseManager Overview and State Model Overview", "printed p.18: Create an Equipment Phase / Create a State Routine", "printed p.31: Equipment Code Guidelines", "printed p.47: State Completion Guidelines"],
+      "verified_claims": ["PhaseManager provides equipment phases and state routines.", "Equipment phase procedural responsibilities can be separated from equipment program device control.", "PSC signals state completion and does not terminate the remaining routine scan."],
+      "limitations": "Legacy documented controller list does not establish current controller, firmware, software edition, or licensing support."
+    },
+    {
+      "id": "AB-04",
+      "publisher": "Rockwell Automation",
+      "title": "Logix 5000 Controllers Add-On Instructions",
+      "publication": "1756-PM010O-EN-P",
+      "publication_date": "November 2026",
+      "url": "https://literature.rockwellautomation.com/idc/groups/literature/documents/pm/1756-pm010_-en-p.pdf",
+      "locators": ["Designing Add-On Instructions", "Defining Add-On Instructions"],
+      "verified_claims": ["An AOI packages reusable logic with declared parameters and local data.", "Parameter direction, instance data, and call behavior require explicit design."],
+      "limitations": "AOI is a software packaging mechanism and is not automatically an ISA-88 Control Module or Equipment Module."
+    }
+  ]
+}
